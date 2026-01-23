@@ -53,4 +53,9 @@ Estabelecer de forma prática e e eficiente uma governança mínima e auditável
 - Entregáveis :
     - Mapa de compliance.
     - Relatório executivo.
+
+## Conclusão
+Ao final dos 90 dias, a Driva terá estabelecido uma base sólida de segurança com políticas claras, controles técnicos e evidências de conformidade, preparando o terreno para avanços futuros na maturidade de segurança da informação.
+
+
  

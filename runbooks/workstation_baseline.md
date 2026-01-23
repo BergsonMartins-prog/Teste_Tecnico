@@ -1,7 +1,7 @@
 # Baseline de Configuração - Estação de Trabalho (Linux)
 
 ## Objetivo 
-Este baseline de configuração destina-se a estações de trabalho Linux (Red Hat) utilizadas em ambientes corporativos. Ele abrange aspectos essenciais de segurança, desempenho e usabilidade, garantindo que estejam protegidas contra ameaças comuns, ao mesmo tempo em que proporcionam uma experiência de usuário eficiente.
+Este runbook destina-se a estações de trabalho Linux (Red Hat) utilizadas em ambientes corporativos. Ele abrange aspectos essenciais de segurança, desempenho e usabilidade, garantindo que estejam protegidas contra ameaças comuns, ao mesmo tempo em que proporcionam uma experiência de usuário eficiente.
 
 ## Escopo
 Este documento aplica-se a todas as estações de trabalho Linux utilizadas por funcionários, contratados e terceiros dentro da organização.
