@@ -1,4 +1,4 @@
-# Hardening básico para servidores Linux
+# Hardening básico para servidores Linux (V 1.0)
 ## Objetivo
 Este runbook descreve as etapas essenciais para o hardening de sistemas Linux, especificamente para a distribuição Ubuntu 24.04 LTS. Ele abrange aspectos essenciais de segurança, desempenho e usabilidade, garantindo que estejam protegidas contra ameaças comuns, ao mesmo tempo em que proporcionam uma experiência de usuário eficiente.
 ## Escopo
