@@ -44,7 +44,7 @@ Arquivo de exemplo contendo a estrutura de grupos de usuários.
 - `email`: E-mail do grupo, usado para mapear roles.
 - `members`: Lista de e-mails dos usuários membros do grupo.
 
-**Uso:** Substitua por dados reais de grupos da sua organização.
+**Uso:** Substitua por dados reais.
 
 ## Como Usar
 1. Configure `sample_groups.json` com seus grupos e membros.

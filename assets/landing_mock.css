@@ -51,17 +51,17 @@ input {
 
 .forgot {
   display: block;
-  margin-top: 10px;
-  margin-left: 180px;
+  margin: 10px 0;
   color: #f47c20;
   font-size: 14px;
   text-decoration: none;
+  text-align: center;
 }
 
 .signup {
-  margin-top: 15px;
+  margin: 15px 0;
   font-size: 14px;
-  margin-left: 100px;
+  text-align: center;
 }
 
 .signup a {
@@ -72,7 +72,6 @@ input {
 .divider {
   margin: 25px 0;
   text-align: center;
-  border-bottom: 1px solid rgba(255,255,255,0.3);
   line-height: 0;
 }
 
@@ -97,4 +96,90 @@ input {
 /* BACKGROUND DIREITO */
 body {
     background-image: url(Fundo_site.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Responsividade */
+@media (max-width: 767px) {
+  .page {
+    flex-direction: column;
+  }
+
+  .login-area {
+    width: 100%;
+    padding: 30px 20px;
+  }
+
+  .login-banner img {
+    max-width: 250px;
+  }
+
+  .forgot {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .signup {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .bg-art {
+    display: none; /* Oculta o background artístico em telas pequenas */
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  .login-area {
+    width: 45%;
+    padding: 50px;
+  }
+
+  .login-banner img {
+    max-width: 300px;
+  }
+
+  .forgot {
+    margin-left: 150px;
+  }
+
+  .signup {
+    margin-left: 80px;
+  }
+}
+
+@media (max-width: 480px) {
+  .login-area {
+    padding: 20px 15px;
+  }
+
+  .login-banner img {
+    max-width: 200px;
+  }
+
+  input, .btn-primary, .social-btn {
+    font-size: 16px; /* Evita zoom no iOS */
+  }
+}
+
+@media (min-width: 1200px) {
+  .login-area {
+    padding: 80px;
+  }
+
+  .login-banner img {
+    max-width: 400px;
+  }
+}
+
+@media (min-width: 1600px) {
+  .login-area {
+    padding: 100px;
+  }
+
+  .login-banner img {
+    max-width: 450px;
+  }
 }

@@ -7,7 +7,7 @@ Esta campanha tem como objetivo elevar o nível de maturidade dos colaboradores 
 - Incentivar o reporte rápido ao time de Segurança.
 - Fornecer feedback educativo instantâneo.
 ## 2. Escopo 
-Fica definido à campanha somente a e-mails corporativos, sem impacto em sistemas reais, não haverá punições aos colaboradores quanto a relização dessa campanha, tão pouco deverá ser interpretada como uma auditoria disciplinar.
+Fica definido à campanha somente a e-mails corporativos, sem impacto em sistemas reais, não haverá punições aos colaboradores quanto a realização dessa campanha, tampouco deverá ser interpretada como uma auditoria disciplinar.
 ## 3. Público-Alvo e Frequência
 Será definido o público-alvo baseado na sua atuação dentro da sua empresa assim como a frequência que isso ocorrerá. 
 | Público-Alvo | Frequência | Motivo | Quando ajustar | 
@@ -63,7 +63,7 @@ Essa abordagem garante que a campanha não seja um evento isolado, mas parte de 
 A campanha de simulação de phishing deve ser conduzida com os mais altos padrões éticos e de segurança, garantindo que não cause danos aos participantes e proteja suas informações pessoais.
 
 ### 6.1 Princípios Éticos
-- **Não-Puniçãp**: A campanha não deve causar estresse, ansiedade ou danos psicológicos aos colaboradores. Evitar simulações durante períodos de crise ou alta tensão.
+- **Não-Punição**: A campanha não deve causar estresse, ansiedade ou danos psicológicos aos colaboradores. Evitar simulações durante períodos de crise ou alta tensão.
 - **Consentimento Implícito**: Embora não seja requerido consentimento explícito, a campanha deve ser comunicada previamente como parte da política de segurança da empresa.
 - **Transparência**: Informar claramente o propósito educativo e que não há consequências negativas para participantes.
 - **Igualdade**: Garantir que simulações sejam aplicadas de forma justa.

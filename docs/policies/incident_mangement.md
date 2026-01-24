@@ -12,7 +12,7 @@ Esta medida permite que a organização detecte incidentes de segurança de form
 ## 3. Definição de Incidente
 Um incidente é definido como qualquer evento que comprometa ou tenha o potencial de comprometer a confidencialidade, integridade ou disponibilidade dos sistemas de informação, dados ou operações da organização.
 
-## 4 Visão geral da política
+## 4. Visão geral da política
 Todos os colaboradores, contratados, prestadores de serviços e qualquer outra entidade que tenha acesso aos sistemas da organização devem  relatar imediatamente qualquer incidente de segurança identificado ao time de Segurança de Informação/equipe de Respostas a Incidentes ou ao canal designado para esse fim. Sob hipótese alguma, incidentes não devem ser ignorados ou tratados de forma independente.
 - Assim que o incidente for relatado, a equipe de segurança coletará todas as informações relevantes para iniciar a investigação.
 - Incidentes que envolvam clientes (processos e sigilo de dados) também serão reportados ao gerente de Relação com o Cliente. Este, em conjunto com a equipe de segurança, manterá o cliente informado sobre o progresso da investigação e as medidas tomadas para mitigar o impacto.

@@ -27,7 +27,6 @@ def sync():
 
     desired_access = {}
 
-    # Build desired state
     for group in groups:
         role = ROLE_MAPPING.get(group["email"])
         if not role:

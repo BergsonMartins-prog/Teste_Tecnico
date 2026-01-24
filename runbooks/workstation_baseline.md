@@ -15,7 +15,7 @@ Configurações recomendadas:
     - Defina `gpgcheck=1` dentro da seção `[main]`.
 
 - Habilitar atualizações  para o sistema operacional. Para configurar:
-    - Utizilize o comando `yum update` regularmente para aplicar atualizações.
+    - Utilize o comando `yum update` regularmente para aplicar atualizações.
     - Também é necessário o uso do `yum --security update` para aplicar apenas atualizações de segurança.
 
 - Remoção de softwares vulneráveis ou desnecessários (Caso algum desses softwares sejam necessários, uma avaliação de riscos é necessária para o uso). Para configurar:
@@ -82,7 +82,7 @@ Configurações recomendadas:
 ### 5. Bloqueio de Tela e Controle de Dispositivos(USB)
 A configuração de bloqueio de tela automático e proteção por senha é essencial para garantir que a estação de trabalho permaneça segura quando não estiver em uso. Apesar de ser uma medida simples, ela previne o acesso não autorizado aos dados e recursos do sistema. O controle de dispositivos USB também é importante para evitar a introdução de malware ou a extração não autorizada de dados.
 Configurações recomendadas:
-- Habilitar o protetor de tela automaticamente quando o usuário estiver ocioso. Para confirgurar:
+- Habilitar o protetor de tela automaticamente quando o usuário estiver ocioso. Para configurar:
     - Crie um banco de dados local para configurações em todo o sistema no arquivo `etc/dconf/db/local.d/00-screensaver`
     - Adicione as seguintes linhas ao arquivo para um tempo de 180 segundos de ociosidade:
       - `[org/gnome/desktop/screensaver]`
@@ -109,7 +109,7 @@ Configurações recomendadas:
 A configuração adequada de autenticação e políticas de senha é crucial para garantir que apenas usuários autorizados possam acessar a estação de trabalho. O PAM (Pluggable Authentication Modules) é uma estrutura flexível que permite configurar métodos de autenticação e políticas de segurança. Ele oferece múltiplos esquemas de autenticação de baixo nível em uma interface de programação de aplicações de alto nível. 
 Configurações recomendadas:
 - Instale o pacote necessário: `yum install pam`.
-    - Configure o hashing de senhas para usar o algortimo SHA-512. Para configirar edite o arquivo `/etc/pam.d/system-auth` e adicione ou modifique a seguinte linha:
+    - Configure o hashing de senhas para usar o algoritmo SHA-512. Para configurar edite o arquivo `/etc/pam.d/system-auth` e adicione ou modifique a seguinte linha:
          - `password sufficient pam_unix.so sha512 shadow  try_first_pass use_authtok`
     - Configure políticas de senha fortes no arquivo `/etc/security/pwquality.conf`. Exemplos:
          - `minlen = 12` (Define o comprimento mínimo da senha para 12 caracteres)
