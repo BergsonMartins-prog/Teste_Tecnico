@@ -77,7 +77,6 @@ input {
 }
 
 .divider::before {
-  content: "OU";
   background: #0a3558;
   padding: 0 10px;
 }
