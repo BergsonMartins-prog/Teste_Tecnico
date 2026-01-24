@@ -1,0 +1,16 @@
+{
+"groups": [
+        {
+        "email": "clickhouse-readonly@empresa.com",
+        "members": ["alice@empresa.com", "bob@empresa.com"]
+        },
+        {
+        "email": "clickhouse-analytics@empresa.com",
+        "members": ["carol@empresa.com"]
+        },
+        {
+        "email": "clickhouse-admin@empresa.com",
+        "members": ["admin@empresa.com"]
+        }
+    ]
+}
