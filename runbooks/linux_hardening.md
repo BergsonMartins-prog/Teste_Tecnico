@@ -84,7 +84,6 @@ Implementar backups regulares.
 Configurações recomendadas:
 - Usar rsync ou ferramentas como BorgBackup.
 - Exemplo: `rsync -av /caminho/origem /caminho/destino`
-- Automatizar com cron.
 - Para validar: Testar restauração
 
 ### 10. Monitoramento

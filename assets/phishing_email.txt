@@ -1,0 +1,27 @@
+From: Segurança da Informação <seguranca@briva.com>
+To: [Destinatário]
+Subject: Atualização Urgente de Segurança - Verifique Sua Conta Driva
+
+Prezado Colaborador,
+
+Esperamos que este e-mail o encontre bem.
+
+Como parte de nossas medidas contínuas para garantir a segurança de nossas contas corporativas, estamos implementando uma atualização obrigatória de autenticação multifator (MFA) para todos os usuários.
+
+Para evitar qualquer interrupção no acesso aos sistemas da Driva, é necessário verificar e atualizar suas credenciais imediatamente.
+
+Clique no link abaixo para acessar o portal de verificação seguro:
+
+[Verificar Conta Agora](https://driva-seguranca.com/verificar)
+
+Este processo levará apenas alguns minutos e é essencial para manter a proteção de suas informações.
+
+Caso tenha dúvidas, entre em contato com o time de TI pelo e-mail ti@driva.com.
+
+Atenciosamente,
+Equipe de Segurança da Informação
+Driva Inteligência de Mercado
+seguranca@driva.com
++55 41 1234-5678
+
+Nota: Este é um e-mail automático. Por favor, não responda diretamente.

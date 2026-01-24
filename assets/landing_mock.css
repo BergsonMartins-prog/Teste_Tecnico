@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #0a3558, #0e456f);
+}
+
+.page {
+  display: flex;
+  height: 100vh;
+}
+
+/* LOGIN */
+.login-area {
+  width: 40%;
+  padding: 60px;
+  color: #fff;
+}
+
+.login-banner {
+  margin-bottom: 30px;
+}
+
+.login-banner img {
+  max-width: 320px;
+  width: 100%;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 4px;
+  border: none;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 12px;
+  background: #f47c20;
+  border: none;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.forgot {
+  display: block;
+  margin-top: 10px;
+  margin-left: 180px;
+  color: #f47c20;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.signup {
+  margin-top: 15px;
+  font-size: 14px;
+  margin-left: 100px;
+}
+
+.signup a {
+  color: #f47c20;
+  text-decoration: none;
+}
+
+.divider {
+  margin: 25px 0;
+  text-align: center;
+  border-bottom: 1px solid rgba(255,255,255,0.3);
+  line-height: 0;
+}
+
+.divider::before {
+  content: "OU";
+  background: #0a3558;
+  padding: 0 10px;
+}
+
+.social-btn {
+  background: #fff;
+  color: #333;
+  padding: 10px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+/* BACKGROUND DIREITO */
+body {
+    background-image: url(Fundo_site.png);
+}
