@@ -1,6 +1,6 @@
 # Política de Controle de Acessos e Privilégios
 ## 1. Escopo
-Esta política se aplica a todos os colaboradores, contratados, prestadores de serviços e qualquer outra entidade que tenha acesso aos sistemas e dados da organização. Sevidores e sistemas de informação gerenciados pela organização também estão sujeitos a esta política.
+Esta política se aplica a todos os colaboradores, contratados, prestadores de serviços e qualquer outra entidade que tenha acesso aos sistemas e dados da organização. Servidores e sistemas de informação gerenciados pela organização também estão sujeitos a esta política.
 ## 2. Propósito
 O objetivo desta política é estabelecer diretrizes claras para o controle de acessos e privilégios aos sistemas e dados da organização, garantindo a proteção das informações sensíveis, a conformidade com regulamentações aplicáveis e a mitigação de riscos relacionados ao acesso não autorizado.
 ## 3. Controles de permissão
@@ -18,14 +18,14 @@ Definem-se os seguintes papéis e suas respectivas permissões, baseados no Role
 | Sistema A  | read,write,delete,edit,execute.  |
 | Sistema B  | read,write,delete |
 ### 3.3 Gestão de Direitos
-Os direitos relativos às categorias de funções mencionadas anteriormente são atribuídas da seguinte forma:
+Os direitos relativos às categorias de funções mencionadas anteriormente são atribuídos da seguinte forma:
 | Nome do sistema/rede/serviço/zonas seguras  | Quem é autorizado para garantir ou remover direitos | Formas de processo de autorização |
 | ------------- | ------------- |-------------|
 | Sistema A  | Administrador de sistemas | Processo de aprovação por supervisor imediato e registro no sistema de gestão de acesso |
 
 A pessoa que concede ou remove os direitos deve levar em conta as demandas de negócios e de segurança para o acesso, bem como a classificação da informação acessada.
-### 3.4 Revisão Periodica dos direitos de acesso
-Os proprietários de sistemas e instalações com permissões de acesso especiais devem revisar regularmente as permissões de acesso para que estejam alinhadas aos reuisitos de negócio e segurança.
+### 3.4 Revisão Periódica dos direitos de acesso
+Os proprietários de sistemas e instalações com permissões de acesso especiais devem revisar regularmente as permissões de acesso para que estejam alinhadas aos requisitos de negócio e segurança.
 | Nome do sistema/rede/serviço/zonas seguras  | Intervalos para revisão |
 | ------------- | ------------- |
 | Sistema A  | X dias/semanas/meses  |
@@ -34,7 +34,7 @@ Todas as revisões devem ser documentadas e mantidas de forma segura para que n�
 ### 3.5 Alteração de vínculo empregatício ou recisão de contrato
 Quando um colaborador ou prestador de serviços tiver seu vínculo empregatício alterado ou rescindido, todos os acessos e privilégios devem ser revogados imediatamente.
 
-Também deve ser aplicados em qualquer alteração ou expiração de contratos com terceiros que envolvam acesso aos sistemas, serviços ou acesso físico às instalações. Qualquer acesso temporário concedido a terceiros deve ser revogado imediatamente após o término do contrato ou serviço.
+Também deve ser aplicada em qualquer alteração ou expiração de contratos com terceiros que envolvam acesso aos sistemas, serviços ou acesso físico às instalações. Qualquer acesso temporário concedido a terceiros deve ser revogado imediatamente após o término do contrato ou serviço.
 ## 4. Gestão de documentos com base nesta diretriz
 | Nome do registro  | Local de armazenamento | Responsável pelo armazenamento  | Controles para proteção do registro | Tempo de retenção |
 | ------------- | ------------- |-------------|-------------|-------------|
@@ -52,3 +52,6 @@ Ao avaliar a eficácia e a conformidade desta diretriz, deve ser considerado:
 [Assinatura do Proprietário]
 
 [Data]
+
+
+[Versão 1.x]

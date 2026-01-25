@@ -7,7 +7,7 @@ Esta campanha tem como objetivo elevar o nível de maturidade dos colaboradores 
 - Incentivar o reporte rápido ao time de Segurança.
 - Fornecer feedback educativo instantâneo.
 ## 2. Escopo 
-Fica definido à campanha somente a e-mails corporativos, sem impacto em sistemas reais, não haverá punições aos colaboradores quanto a realização dessa campanha, tampouco deverá ser interpretada como uma auditoria disciplinar.
+Fica definido a campanha somente a e-mails corporativos, sem impacto em sistemas reais, não haverá punições aos colaboradores quanto a realização dessa campanha, tampouco deverá ser interpretada como uma auditoria disciplinar.
 ## 3. Público-Alvo e Frequência
 Será definido o público-alvo baseado na sua atuação dentro da sua empresa assim como a frequência que isso ocorrerá. 
 | Público-Alvo | Frequência | Motivo | Quando ajustar | 
@@ -15,7 +15,7 @@ Será definido o público-alvo baseado na sua atuação dentro da sua empresa as
 | **Baseline** | bimestral ou trimestral | Reinforça reconhecimento sem fadiga de alertas, mantém hábitos vivos entre incidentes | Caso haja queda no engajamento, renove os temas ou personalize as abordagens antes de elevar a frequência das simulações.|
 | **Cargos de alto risco** | Mensalmente | Níveis elevados de exposição justificam ciclos de treinamentos mais curtos | Ajuste pela taxa de denúncia e no tempo de resposta, diminuir em caso de falsos positivos ou sobrecarga operacional|
 |**Novos contratados** | 1 semana após o *onboarding*, seguido por pontos de contato  aos 30,60,90 dias | Estabelece uma relação de confiança desde o início | Postergue ou reduza a complexidade das campanhas durante janelas críticas de onboarding ou em períodos de alta carga de trabalho | 
-|**Períodos Cíticos(crises, layoffs, reestruturamento,etc)** | Pausa ou diminuição na campanha | Preserva o vículo de confiança, evitando reações adversas | Reinicie as atividades por meio de comunicações transparentes, utilizando uma progressão de dificuldade moderada | 
+| **Períodos Críticos(crises, layoffs, reestruturamento,etc)** | Pausa ou diminuição na campanha | Preserva o vínculo de confiança, evitando reações adversas | Reinicie as atividades por meio de comunicações transparentes, utilizando uma progressão de dificuldade moderada |
 
 Fica definido para fins de coleta de dados que a campanha será voltada para colaboradores das linhas de base da empresa.
 

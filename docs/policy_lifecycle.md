@@ -14,9 +14,9 @@ A tabela abaixo apresenta um mapa simples relacionando políticas a controles as
 
 | Política | Controles | Evidências |
 |----------|-----------|------------|
-| Gestão de Incidentes | Relatório imediato de incidentes; Classificação por gravidade; Tratamento seguindo ciclo de vida | Relatórios de incidentes; Logs de auditoria; Registros de treinamentos da IRT |
-| Uso Aceitável | Definição de uso aceitável/inaceitável; Monitoramento de acesso; Aplicação de consequências | Logs de acesso; Relatórios de auditorias; Registros de violações e ações disciplinares |
-| Ciclo de Vida de Políticas | Definição de owner; Frequência de revisão; Versionamento | Documentos de aprovação; Registros de revisões; Histórico de versões |
+| Gestão de Incidentes | Relatório imediato de incidentes; Classificação por gravidade; Tratamento seguindo ciclo de vida | Relatórios de incidentes, Logs de auditoria, Registros de treinamentos da IRT |
+| Uso Aceitável | Definição de uso aceitável/inaceitável,Aplicação de consequências | Relatórios de auditorias, Registros de violações e ações disciplinares |
+| Controle de Acessos| Relatórios de acesso, Monitoramento de acessos | Logs de acesso |
 
 Este mapa serve como referência para implementação e auditoria, garantindo que controles sejam eficazes e evidências sejam coletadas adequadamente.
 
@@ -32,7 +32,7 @@ Este mapa serve como referência para implementação e auditoria, garantindo qu
 - Revisar internamente para garantir clareza, consistência e alinhamento com outras políticas.
 
 ## 3. Aprovação
-- Submeter o rascunho para revisão e aprovação por partes interessadas, como liderança executiva, jurídico e comitês de governança.
+- Submeter o rascunho para revisão e aprovação por partes interessadas, como liderança executiva, jurídico e governança.
 - Incorporar feedback e obter assinaturas de aprovação.
 - Documentar o processo de aprovação para auditoria.
 

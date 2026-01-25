@@ -1,7 +1,7 @@
 # Security MVP - 90 Days Plan
-Este documento descreve um plano de 90 dias para implementar um MVP (Produto Mínimo Viável) de segurança, incluindo políticas mínimas,ciclo de vida das políticas e mapeamento para controles e evidências.
+Este documento descreve um plano de 90 dias para implementar um MVP (Produto Mínimo Viável) de segurança, incluindo políticas mínimas, ciclo de vida das políticas e mapeamento para controles e evidências.
 ## Objetivo
-Estabelecer de forma prática e e eficiente uma governança mínima e auditável, reduzindo riscos e preparando a Driva para evoluir para níveis mais avançados de segurança.
+Estabelecer de forma prática e eficiente uma governança mínima e auditável, reduzindo riscos e preparando a Driva para evoluir para níveis mais avançados de segurança.
 ## Estrutura do Plano (Timeline)
 - 0-30 dias: Estrutura mínima e políticas essenciais.
 - 31-60 dias: Implementação de controles e evidências.
@@ -10,9 +10,9 @@ Estabelecer de forma prática e e eficiente uma governança mínima e auditável
 ### Semana 1-2: Fundação
 - Definição do *owner* do projeto de segurança.
 - Levantamento de riscos e ameaças principais.
-- Criação das 3 políticas mínimas(acesso,incidentes e uso aceitável).
+- Criação das 3 políticas mínimas (acesso, incidentes e uso aceitável).
 - Aprovação das políticas pela liderança.
-- Entregáveis :
+- Entregáveis:
     - Políticas documentadas e aprovadas.
     - Responsável designado.
 ### Semana 3-4: Comunicação e Treinamento
@@ -26,7 +26,7 @@ Estabelecer de forma prática e e eficiente uma governança mínima e auditável
 - Revisão e ajuste das configurações de segurança em sistemas críticos.
 - MFA para acesso a sistemas sensíveis.
 - Implementação de monitoramento básico de logs.
-- Implantação de inicial de EDR.
+- Implantação de um EDR inicial.
 - Entregáveis :
     - Relatórios de acesso
     - Evidências técnicas

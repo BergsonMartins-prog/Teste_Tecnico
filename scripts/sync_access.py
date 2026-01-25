@@ -1,9 +1,9 @@
 import json
 
 ROLE_MAPPING = {
-    "clickhouse-readonly@empresa.com": "readonly",
-    "clickhouse-analytics@empresa.com": "analytics_rw",
-    "clickhouse-admin@empresa.com": "admin",
+    "clickhouse-readonly@driva.com": "readonly",
+    "clickhouse-analytics@driva.com": "analytics_rw",
+    "clickhouse-admin@driva.com": "admin",
 }
 
 # Mock ClickHouse client

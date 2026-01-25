@@ -1,7 +1,11 @@
-1. Quais **3 riscos de segurança** você atacaria nas primeiras 2 semanas?
-2. O que você implementaria em **30 dias** com maior redução de risco e menor esforço?
-3. O que você deixaria para depois? Por quê?
-4. Onde você usou **IA** neste teste?
+## 1. Quais **3 riscos de segurança** você atacaria nas primeiras 2 semanas?
+Identidade de acessos e autorização(IAM), trata-se de diversos problemas: comprometimento de contas, monitoramento de atividades e visibilidade de acessos privilegiados.<br>Hardening, traz isonomia para o ambiente de trabalho, todas as máquinas terão a mesma configuração, e, portanto, tudo documentado, permite entender o que é exceção e o que é regra. Novas regras também são aplicadas a ambientes antigos, evitando acúmulo de *misconfigurations*, e permite visibilidade sobre o histórico de mudanças e riscos compreendidos atualmente e no passado.<br>Processo de resposta a incidentes, trata-se de consolidar a área de Segurança através da mitigação de perdas e ter um processo de Resposta a Incidentes bem definido, transformando o pânico em um checklist de atividades. Toda a parte desde Identificação até as Lições Aprendidas cria um ambiente de previsibilidade e aprendizado fazendo com que haja uma troca do nível de maturidade de segurança dentro da empresa.
 
-- O que foi gerado
-- O que você revisou ou ajustou manualmente
+
+## 2. O que você implementaria em **30 dias** com maior redução de risco e menor esforço?
+Programa de conscientização, pode ser um entregável com conceitos básicos, pouca documentação e que pode atingir um grande número de colaboradores. Essa ação tende a ter uma redução de risco significativa, pois traz a sensação de *"awareness"* para as pessoas que são os principais vetores de ataques das ameaças. Essa etapa entraria depois das duas semanas, pois precisa-se trabalhar em cima da prevenção e por isso a conscientização entraria na etapa seguinte.
+
+## 3. O que você deixaria para depois? Por quê?
+Começaria a trabalhar em um sistema de monitoramento(SIEM/SOC),pois o que ainda não for conhecido como risco passará a ser monitorado e compreendido, isso traz um conhecimento interno do que está acontecendo. A princípio considero que já há uma estrutura de EDR, WAF e IDS/IPS, etc., caso não haja a implementação então faria a implementação dessas ferramentas para um maior controle interno de logs, a não utilização de uma ferramenta que conglomere esses logs pode acarretar em uma tarefa complexa e custosa, tanto de tempo quanto de dinheiro, com um SIEM conseguimos monitorar tudo em um só lugar, criar alertas e futuramente automatizar runbooks, liberando carga técnica da operação e garantindo uma maior agilidade para as ações mitigatórias.
+## 4. Onde você usou **IA** neste teste?
+Houve uso de IA junto com a revisão na parte 3b, onde foi gerada uma landing page padrão em HTML e foi complementada para ficar mais fidedigna a uma página de Login da Driva, ajudando a campanha de conscientização. Também foi usada IA para ajudar no cronograma do MVP de 90 dias no que tange a separação semanal de atividades, tive maior clareza de que de 2 em 2 semanas poderia haver uma melhor organização das atividades. E por último, foi gerado e revisado o script de sincronização automática, não possui o entendimento a fundo sobre como funcionava o modelo de Roles, e foi usado como auxílio para o maior entendimento e agilidade. 

@@ -45,7 +45,7 @@ Violações desta política podem resultar em ações disciplinares, incluindo a
 - **Gerentes**: Devem supervisionar o uso adequado pelos membros de suas equipes.
 - **Equipe de TI/Segurança**: Responsável por implementar controles, fornecer treinamentos e investigar violações.
 
-## 10. Gestao desta Diretriz
+## 10. Gestão desta Diretriz
 Esta diretriz tem efeito a partir da data de sua aprovação [data].
 
 O proprietário desta diretriz é [Nome do Proprietário], que é responsável por sua manutenção e atualização a cada [frequência de revisão].
@@ -58,3 +58,5 @@ Ao avaliar a eficácia e a conformidade desta diretriz, deve ser considerado:
 [Assinatura do Proprietário]
 
 [Data]
+
+[Versão 1.x]

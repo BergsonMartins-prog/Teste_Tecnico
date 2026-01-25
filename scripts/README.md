@@ -1,6 +1,6 @@
 # Scripts de Sincronização de Acesso
 
-Este repositório contém scripts para sincronização automática de acessos em sistemas como ClickHouse, baseado em grupos de usuários definidos em JSON.
+Este documento contém scripts para sincronização automática de acessos em sistemas como ClickHouse, baseado em grupos de usuários definidos em JSON.
 
 ## Arquivos
 
@@ -34,8 +34,8 @@ Arquivo de exemplo contendo a estrutura de grupos de usuários.
 {
   "groups": [
     {
-      "email": "group-email@empresa.com",
-      "members": ["user1@empresa.com", "user2@empresa.com"]
+      "email": "group-email@driva.com",
+      "members": ["user1@driva.com", "user2@driva.com"]
     }
   ]
 }

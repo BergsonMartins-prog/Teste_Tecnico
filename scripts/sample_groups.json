@@ -1,16 +1,16 @@
 {
 "groups": [
         {
-        "email": "clickhouse-readonly@empresa.com",
-        "members": ["alice@empresa.com", "bob@empresa.com"]
+        "email": "clickhouse-readonly@driva.com",
+        "members": ["alice@driva.com", "bob@driva.com"]
         },
         {
-        "email": "clickhouse-analytics@empresa.com",
-        "members": ["carol@empresa.com"]
+        "email": "clickhouse-analytics@driva.com",
+        "members": ["carol@driva.com"]
         },
         {
-        "email": "clickhouse-admin@empresa.com",
-        "members": ["admin@empresa.com"]
+        "email": "clickhouse-admin@driva.com",
+        "members": ["admin@driva.com"]
         }
     ]
 }

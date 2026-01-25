@@ -1,7 +1,7 @@
 # Baseline de Configuração - Estação de Trabalho (Linux)
 
 ## Objetivo 
-Este runbook destina-se a estações de trabalho Linux (Red Hat) utilizadas em ambientes corporativos. Ele abrange aspectos essenciais de segurança, desempenho e usabilidade, garantindo que estejam protegidas contra ameaças comuns, ao mesmo tempo em que proporcionam uma experiência de usuário eficiente.
+Este runbook destina-se a estações de trabalho Linux (Red Hat) utilizadas em ambientes corporativos. Ele abrange aspectos essenciais de segurança, desempenho e usabilidade, garantindo que estejam protegidos contra ameaças comuns, ao mesmo tempo em que proporcionam uma experiência de usuário eficiente.
 
 ## Escopo
 Este documento aplica-se a todas as estações de trabalho Linux utilizadas por funcionários, contratados e terceiros dentro da organização.
@@ -92,7 +92,7 @@ Configurações recomendadas:
     - Atualize os bancos de dados do sistema
       - `dconf update`
       
-    - [!**AVISO** ] **Os usários devem sair e entrar antes que as configurações de todo o sistema entrem em vigor**
+    - [!**AVISO** ] **Os usuários devem sair e entrar antes que as configurações de todo o sistema entrem em vigor**
 - Restringir o uso de dispositivos USB. Para configurar usaremos a ferramenta `usbguard`:
     - Instale o pacote necessário: `sudo dnf install usbguard`.
     - Escaneie todos os dispositivos USB atualmente conectados e gere uma política baseada no estado atual:
@@ -117,7 +117,7 @@ Configurações recomendadas:
          - `ucredit = -1` (Exige pelo menos uma letra maiúscula na senha)
          - `lcredit = -1` (Exige pelo menos uma letra minúscula na senha)
          - `ocredit = -1` (Exige pelo menos um caractere especial na senha)
-    - Configure o PAM para bloquear contas apos multiplas tentativas de login falhadas. Edite o arquivo `/etc/pam.d/system-auth` e adicione a seguinte linha:
+    - Configure o PAM para bloquear contas após múltiplas tentativas de login falhadas. Edite o arquivo `/etc/pam.d/system-auth` e adicione a seguinte linha:
          - ```auth required pam_faillock.so preauth audit silent deny=5 unlock_time=900 fail```
          - `auth [default=die] pam_faillock.so authfail audit deny=5 unlock_time=900`
          - `account required pam_faillock.so`
@@ -131,7 +131,7 @@ Configurações recomendadas:
     - Tente fazer múltiplas tentativas de login falhadas e verifique se a conta é bloqueada após o número definido de tentativas.  
 
 ### 7. SELinux
-Selinux (Security-Enhanced Linux) é uma implementação do Linux Kernel que pode ser usada para proteção de programas mal configurados ou malicioso. SELinux fornece a ideia de que todos os programas devem ser limitados em quais arquivos eles podem acessar e quais ações podem executar.
+Selinux (Security-Enhanced Linux) é uma implementação do Linux Kernel que pode ser usada para proteção de programas mal configurados ou maliciosos. SELinux fornece a ideia de que todos os programas devem ser limitados em quais arquivos eles podem acessar e quais ações podem executar.
 Configurações recomendadas:
 - Configure o estado do SELinux para *enforcing* para que possa confinar processos potencialmente comprometidos.
     >  Altere no arquivo `etc/selinux/config`:
@@ -139,25 +139,25 @@ Configurações recomendadas:
 - Garanta que o SELinux não esteja desabilitado no arquivo `/etc/default/grub`
     > Remova do arquivo
     - `selinux=0`
-- Garanta que nenhum *Daemon* esteja sem confinamento pelo SELinux, em uma máquina saudável esse comando não deve retornar nada.
+- Garanta que nenhum *daemon* esteja sem confinamento pelo SELinux, em uma máquina saudável esse comando não deve retornar nada.
     - `ps -eZ | egrep "initrc" | egrep -vw "tr|ps|egrep|bash|awk" | tr ':' ' ' | awk '{ print $NF }'`
 - Para validar se está funcionando:
     - Utilize o comando `sestatus` para verificar o status do SELinux.
     - Verifique os logs do SELinux em `/var/log/audit/audit.log` para identificar quaisquer violações de política.
 ### 8. OPENSSH
-O protocolo SSH provê confidencialidade e integridade para dados trocados entre dois sistemas, bem como a autenticação do servidor através de chaves públicas criptografadas. Para isso é necessária algumas configurações para garantir a segurança.
+O protocolo SSH provê confidencialidade e integridade para dados trocados entre dois sistemas, bem como a autenticação do servidor através de chaves públicas criptografadas. Para isso são necessárias algumas configurações para garantir a segurança.
 Configurações recomendadas:
 - Desative senhas vazias, isso garantirá que login remoto via *SSH* precisará de uma senha.
-    > Dentro do arquivo `/etc/ssh/sshd_congif` insira esta diretiva:
+    > Dentro do arquivo `/etc/ssh/sshd_config` insira esta diretiva:
     - `PermitEmptyPasswords no`
-- Timeout por ociosidade, isso garantirá que o login de usuário será encerrado assim que o `ClinteAliveInterval` for atingido e também configurar o tempo de inatividade de sessões SSH.
+- Timeout por ociosidade, isso garantirá que o login de usuário será encerrado assim que o `ClientAliveInterval` for atingido e também configurar o tempo de inatividade de sessões SSH.
     > Dentro do arquivo `/etc/ssh/sshd_config` insira estas diretivas:
     - `ClientAliveInterval 100`
     - `ClientAliveCountMax 0`
 - Desative o login de root via SSH, isso garantirá que o usuário root não poderá se conectar remotamente via SSH.
     > Dentro do arquivo `/etc/ssh/sshd_config` insira esta diretiva:
     - `PermitRootLogin no`
-- Apesar de ser algo trivial o uso de banners de aviso é uma boa prática de segurança, isso garantirá que usuários não autorizados sejam avisados sobre o uso indevido do sistema.
+- Apesar de ser algo trivial, o uso de banners de aviso é uma boa prática de segurança, isso garantirá que usuários não autorizados sejam avisados sobre o uso indevido do sistema.
     > Dentro do arquivo `/etc/ssh/sshd_config` insira estas diretivas:
     - `Banner /etc/issue.net`
 - Restrinja os algoritmos de criptografia para conexões SSH, isso garantirá que apenas algoritmos fortes sejam utilizados para conexões SSH.
@@ -177,12 +177,12 @@ A realização de backups regulares é essencial para garantir a recuperação d
 Configurações recomendadas:
 - Usando o BorgBackup como exemplo de ferramenta de backup:
     - Instale o Borg Backup: `yum install borgbackup`.
-    - Inicialize um repositório de backup: `borg init --encryption=repokey /caminho/para/repositorio`.
+    - Inicialize um repositório de backup: `borg init --encryption=repokey /caminho/para/repositório`.
     - Crie um script de backup automatizado utilizando o Borg Backup. Exemplo de script:
         ```bash
         #!/bin/bash
-        BACKUP_DIR="/caminho/para/repositorio"
-        SOURCE_DIR="/caminho/para/diretorio_a_ser_backup"
+        BACKUP_DIR="/caminho/para/repositório"
+        SOURCE_DIR="/caminho/para/diretório_a_ser_backup"
         borg create --stats $BACKUP_DIR::'{now:%Y-%m-%d_%H-%M-%S}' $SOURCE_DIR
         borg prune -v --list $BACKUP_DIR --keep-daily=7 --keep-weekly=4 --keep-monthly=6
 
