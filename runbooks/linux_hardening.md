@@ -142,7 +142,7 @@ Configurações recomendadas:
 A realização de backups regulares é essencial para garantir a recuperação de dados em caso de falhas do sistema, ataques de malware ou erros humanos. Um plano de backup bem estruturado ajuda a minimizar a perda de dados e a garantir a continuidade dos negócios.
 Configurações recomendadas:
 - Usando o BorgBackup como exemplo de ferramenta de backup:
-    - Instale o Borg Backup: `yum install borgbackup`.
+    - Instale o Borg Backup: `sudo apt install borgbackup`.
     - Inicialize um repositório de backup: `borg init --encryption=repokey /caminho/para/repositorio`.
     - Crie um script de backup automatizado utilizando o Borg Backup. Exemplo de script:
         ```bash
